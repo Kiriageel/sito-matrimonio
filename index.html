@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Impedisce ai motori di ricerca di indicizzare il sito e l'IBAN -->
+    <meta name="robots" content="noindex, nofollow">
+    
+    <!-- MODIFICA QUI: Nomi degli sposi -->
+    <title>Mario & Giulia | Il Nostro Matrimonio</title>
+    
+    <!-- Font eleganti gratuiti da Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigazione -->
+    <nav class="navbar">
+        <a href="#home" class="logo">M & G</a>
+        <ul class="nav-links">
+            <li><a href="#info">Quando & Dove</a></li>
+            <li><a href="#rsvp">Conferma</a></li>
+            <li><a href="#regalo">Lista Nozze</a></li>
+            <li><a href="#foto">Foto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Copertina (Hero) -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">CI SPOSIAMO</p>
+            <!-- MODIFICA QUI -->
+            <h1>Mario & Giulia</h1>
+            <p class="date">20 Giugno 2027 • Firenze</p>
+            
+            <!-- Countdown gestito da script.js -->
+            <div id="countdown" class="countdown">
+                <div><span id="days">00</span><small>Giorni</small></div>
+                <div><span id="hours">00</span><small>Ore</small></div>
+                <div><span id="minutes">00</span><small>Minuti</small></div>
+                <div><span id="seconds">00</span><small>Secondi</small></div>
+            </div>
+
+            <a href="#rsvp" class="btn">Conferma la presenza</a>
+        </div>
+    </header>
+
+    <!-- Sezione Quando e Dove -->
+    <section id="info" class="section">
+        <div class="container">
+            <h2>Quando & Dove</h2>
+            <p class="section-intro">Ecco tutti i dettagli per non perdere nemmeno un momento della giornata.</p>
+
+            <div class="cards-grid">
+                <!-- Cerimonia -->
+                <div class="card">
+                    <h3>La Cerimonia</h3>
+                    <!-- MODIFICA QUI -->
+                    <p class="time">Ore 11:00</p>
+                    <p><strong>Chiesa di San Miniato al Monte</strong></p>
+                    <p>Via delle Porte Sante, 34, Firenze</p>
+                    <a href="https://maps.google.com/?q=San+Miniato+al+Monte+Firenze" target="_blank" class="btn-outline">Apri su Google Maps</a>
+                </div>
+
+                <!-- Ricevimento -->
+                <div class="card">
+                    <h3>Il Ricevimento</h3>
+                    <!-- MODIFICA QUI -->
+                    <p class="time">A seguire (ore 13:30)</p>
+                    <p><strong>Villa Belvedere</strong></p>
+                    <p>Via dei Colli, 12, Firenze</p>
+                    <a href="https://maps.google.com/?q=Firenze" target="_blank" class="btn-outline">Apri su Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sezione RSVP e Allergie -->
+    <section id="rsvp" class="section bg-alt">
+        <div class="container form-container">
+            <h2>Conferma la presenza (RSVP)</h2>
+            <!-- MODIFICA QUI: Data limite -->
+            <p class="section-intro">Vi chiediamo gentilmente di darci conferma entro il <strong>15 Maggio 2027</strong>, segnalando eventuali allergie o esigenze alimentari.</p>
+
+            <!-- MODIFICA QUI: Sostituisci "IL_TUO_ID_FORMSPREE" con il codice gratuito di Formspree.io -->
+            <form action="https://formspree.io/f/IL_TUO_ID_FORMSPREE" method="POST" class="rsvp-form">
+                <div class="form-group">
+                    <label for="nome">Nome e Cognome (o Famiglia) *</label>
+                    <input type="text" id="nome" name="Nome" required placeholder="Es. Luca Rossi e Anna Bianchi">
+                </div>
+
+                <div class="form-group">
+                    <label for="partecipazione">Parteciperete? *</label>
+                    <select id="partecipazione" name="Partecipazione" required>
+                        <option value="Si, ci saremo!">Sì, non vediamo l'ora!</option>
+                        <option value="Purtroppo non riusciamo">Purtroppo non riusciremo a esserci</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="adulti">Numero Adulti *</label>
+                        <input type="number" id="adulti" name="Adulti" min="0" max="10" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bambini">Numero Bambini</label>
+                        <input type="number" id="bambini" name="Bambini" min="0" max="10" value="0">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="allergie">Allergie, intolleranze o menu speciali (vegetariano, vegano, celiaco...)</label>
+                    <textarea id="allergie" name="Allergie_e_Menu" rows="3" placeholder="Indica il nome della persona e l'eventuale esigenza alimentare"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="note">Un messaggio per noi o una canzone che vuoi ballare</label>
+                    <textarea id="note" name="Note" rows="2" placeholder="Opzionale"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-full">Invia Conferma</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sezione Lista Nozze / IBAN -->
+    <section id="regalo" class="section">
+        <div class="container text-center">
+            <h2>Lista Nozze</h2>
+            <p class="section-intro">La vostra presenza è il regalo più grande. Se desiderate contribuire al nostro viaggio di nozze, potete farlo qui:</p>
+
+            <div class="iban-box">
+                <!-- MODIFICA QUI: Dati bancari -->
+                <p><strong>Intestatario:</strong> Mario Rossi e Giulia Bianchi</p>
+                <p><strong>Causale:</strong> Regalo matrimonio Mario e Giulia</p>
+                
+                <div class="iban-copy-row">
+                    <code id="iban-text">IT60 X054 2811 1010 0000 0123 456</code>
+                    <button type="button" id="copy-iban-btn" class="btn-small">Copia IBAN</button>
+                </div>
+                <span id="copy-feedback" class="copy-feedback"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sezione Galleria Foto -->
+    <section id="foto" class="section bg-alt">
+        <div class="container text-center">
+            <h2>Le Foto del Matrimonio</h2>
+            <p class="section-intro">Dopo il grande giorno qui troverete i nostri scatti preferiti e il link per scaricare tutte le foto in alta risoluzione o caricare le vostre!</p>
+
+            <!-- MODIFICA QUI: Quando avrai l'album su Google Foto o iCloud, sostituisci # con il link -->
+            <a href="#" target="_blank" class="btn-outline" id="album-link">Vai all'Album Condiviso (in arrivo)</a>
+
+            <!-- Griglia foto: dopo il matrimonio aggiungi i tag <img> con le foto salvate nella cartella /img -->
+            <div class="gallery-grid">
+                <div class="photo-placeholder">Foto in arrivo dopo il grande giorno</div>
+                <div class="photo-placeholder">Foto in arrivo dopo il grande giorno</div>
+                <div class="photo-placeholder">Foto in arrivo dopo il grande giorno</div>
+                <!-- Esempio per quando avrai le foto:
+                <img src="img/foto1.webp" alt="Mario e Giulia" loading="lazy">
+                -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Con affetto, Mario & Giulia • 2027</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
