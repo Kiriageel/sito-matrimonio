@@ -45,24 +45,24 @@
     <section id="info" class="section">
         <div class="container">
             <h2>Quando & Dove</h2>
-            <p class="section-intro">Ecco tutti i dettagli per non perdere nemmeno un momento della giornata.</p>
+            <p class="section-intro">Cerimonia e ricevimento si terranno nella stessa location, così potrete godervi la giornata senza spostamenti.</p>
 
-            <div class="cards-grid">
-                <div class="card">
-                    <h3>La Cerimonia</h3>
-                    <p class="time" id="cerimonia-orario"></p>
-                    <p><strong id="cerimonia-luogo"></strong></p>
-                    <p id="cerimonia-indirizzo"></p>
-                    <a href="#" target="_blank" class="btn-outline" id="cerimonia-maps">Apri su Google Maps</a>
+            <div class="card card-single">
+                <h3 id="location-luogo"></h3>
+                <p id="location-indirizzo" class="location-address"></p>
+                
+                <div class="schedule-row">
+                    <div>
+                        <small>LA CERIMONIA</small>
+                        <p class="time" id="location-orario-cerimonia"></p>
+                    </div>
+                    <div>
+                        <small>IL RICEVIMENTO</small>
+                        <p class="time" id="location-orario-ricevimento"></p>
+                    </div>
                 </div>
 
-                <div class="card">
-                    <h3>Il Ricevimento</h3>
-                    <p class="time" id="ricevimento-orario"></p>
-                    <p><strong id="ricevimento-luogo"></strong></p>
-                    <p id="ricevimento-indirizzo"></p>
-                    <a href="#" target="_blank" class="btn-outline" id="ricevimento-maps">Apri su Google Maps</a>
-                </div>
+                <a href="#" target="_blank" class="btn-outline" id="location-maps">Apri su Google Maps</a>
             </div>
         </div>
     </section>

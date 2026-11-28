@@ -7,17 +7,12 @@ document.getElementById("hero-names").innerText = WEDDING_CONFIG.sposi.nomi;
 document.getElementById("hero-date").innerText = `${WEDDING_CONFIG.sposi.dataTesto} • ${WEDDING_CONFIG.sposi.citta}`;
 document.getElementById("footer-text").innerText = `Con affetto, ${WEDDING_CONFIG.sposi.nomi} • ${WEDDING_CONFIG.sposi.anno}`;
 
-// Cerimonia
-document.getElementById("cerimonia-orario").innerText = WEDDING_CONFIG.cerimonia.orario;
-document.getElementById("cerimonia-luogo").innerText = WEDDING_CONFIG.cerimonia.luogo;
-document.getElementById("cerimonia-indirizzo").innerText = WEDDING_CONFIG.cerimonia.indirizzo;
-document.getElementById("cerimonia-maps").href = WEDDING_CONFIG.cerimonia.linkMaps;
-
-// Ricevimento
-document.getElementById("ricevimento-orario").innerText = WEDDING_CONFIG.ricevimento.orario;
-document.getElementById("ricevimento-luogo").innerText = WEDDING_CONFIG.ricevimento.luogo;
-document.getElementById("ricevimento-indirizzo").innerText = WEDDING_CONFIG.ricevimento.indirizzo;
-document.getElementById("ricevimento-maps").href = WEDDING_CONFIG.ricevimento.linkMaps;
+// Location unica (Cerimonia + Ricevimento)
+document.getElementById("location-luogo").innerText = WEDDING_CONFIG.location.luogo;
+document.getElementById("location-indirizzo").innerText = WEDDING_CONFIG.location.indirizzo;
+document.getElementById("location-orario-cerimonia").innerText = WEDDING_CONFIG.location.orarioCerimonia;
+document.getElementById("location-orario-ricevimento").innerText = WEDDING_CONFIG.location.orarioRicevimento;
+document.getElementById("location-maps").href = WEDDING_CONFIG.location.linkMaps;
 
 // RSVP
 document.getElementById("rsvp-deadline").innerText = WEDDING_CONFIG.rsvp.dataLimite;

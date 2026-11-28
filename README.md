@@ -15,7 +15,7 @@ Sito statico gratuito ospitato su **GitHub Pages** per gestire informazioni dell
 ### 1. Modificare dati, luoghi e IBAN
 Apri il file `config.js` e aggiorna i valori tra virgolette:
 - **sposi**: nomi, città e `dataCountdown` (nel formato `"AAAA-MM-GGTHH:MM:SS"`).
-- **cerimonia / ricevimento**: orari, nomi delle location, indirizzi e link di Google Maps.
+- **location**: nome della location, indirizzo, orari di cerimonia e ricevimento e link di Google Maps
 - **regalo**: intestatario, causale e IBAN (gli spazi vengono rimossi in automatico dal pulsante "Copia IBAN").
 
 ### 2. Attivare il modulo RSVP (Conferme e Allergie)

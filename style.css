@@ -378,3 +378,36 @@ footer {
         padding: 1.5rem;
     }
 }
+
+/* Card unica per Cerimonia + Ricevimento */
+.card-single {
+    max-width: 580px;
+    margin: 0 auto;
+}
+
+.location-address {
+    color: var(--text-muted);
+    margin-bottom: 1.8rem;
+}
+
+.schedule-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 1.2rem 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 1rem;
+}
+
+.schedule-row small {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    margin-bottom: 0.3rem;
+}
+
+.schedule-row .time {
+    margin-bottom: 0;
+}

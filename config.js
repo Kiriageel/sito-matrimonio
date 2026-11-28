@@ -9,18 +9,12 @@ const WEDDING_CONFIG = {
         anno: "2027"
     },
 
-    cerimonia: {
-        orario: "Ore 11:00",
-        luogo: "Nome Chiesa o Comune",
-        indirizzo: "Via Roma 1, Città",
-        linkMaps: "https://maps.google.com/?q=Italia"
-    },
-
-    ricevimento: {
-        orario: "A seguire (ore 13:30)",
-        luogo: "Nome Location / Villa",
-        indirizzo: "Via dei Colli 10, Città",
-        linkMaps: "https://maps.google.com/?q=Italia"
+    location: {
+        luogo: "Corte del Mulino",
+        indirizzo: "Via Brugnoletta, 101, 42019 Fellegara RE",
+        orarioCerimonia: "Ore 16:00",
+        orarioRicevimento: "A seguire (ore 18:30)",
+        linkMaps: "https://maps.app.goo.gl/JUXf8L6cSz8PGDKT7"
     },
 
     rsvp: {
@@ -31,7 +25,7 @@ const WEDDING_CONFIG = {
 
     regalo: {
         messaggio: "La vostra presenza è il regalo più grande. Se desiderate contribuire al nostro viaggio di nozze, potete farlo qui:",
-        intestatario: "Alessio [Cognome] e Vanessa [Cognome]",
+        intestatario: "Alessio Ferrari e Vanessa Meglioli",
         causale: "Regalo matrimonio Alessio e Vanessa",
         iban: "IT00 X000 0000 0000 0000 0000 000"
     },
