@@ -29,8 +29,8 @@ const WEDDING_CONFIG = {
     },
 
     foto: {
-        linkAlbum: "",
-        testoBottoneAlbum: "Vai all'Album Condiviso (in arrivo)",
+        linkAlbum: "https://photos.app.goo.gl/GoeYz5RhFFQbeA1w9",
+        testoBottoneAlbum: "Apri l'Album e Carica le tue Foto",
         elencoFoto: []
     }
 };
