@@ -1,6 +1,6 @@
 const WEDDING_CONFIG = {
     sposi: {
-        nomi: "Alessio & Vanessa",
+        nomi: "Alessio e Vanessa",
         iniziali: "A & V",
         dataTesto: "4 Dicembre 2027",
         citta: "Fellegara",
