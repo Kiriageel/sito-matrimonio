@@ -20,7 +20,7 @@ const WEDDING_CONFIG = {
     rsvp: {
         dataLimite: "31 Ottobre 2027",
         // Incolla qui il link del tuo form gratuito creato su formspree.io
-        formspreeUrl: "https://formspree.io/f/IL_TUO_ID_FORMSPREE"
+        formspreeUrl: "https://formspree.io/f/xrpqvlny"
     },
 
     regalo: {
