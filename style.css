@@ -411,3 +411,61 @@ footer {
 .schedule-row .time {
     margin-bottom: 0;
 }
+
+/* ==========================================
+   CORSIVO ELEGANTE PER I TITOLI PRINCIPALI
+   ========================================== */
+.hero h1,
+h2,
+.card h3 {
+    font-style: italic;
+}
+
+/* ==========================================
+   OTTIMIZZAZIONE VISUALIZZAZIONE MOBILE
+   ========================================== */
+@media (max-width: 600px) {
+    /* Menu su una sola riga senza andare a capo */
+    .navbar {
+        padding: 0.8rem 3%;
+        gap: 0.6rem;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 0.8rem;
+        flex-wrap: nowrap;
+    }
+
+    .nav-links a {
+        font-size: 0.68rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+    }
+
+    /* Countdown: tutti e 4 i riquadri allineati su una riga */
+    .countdown {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.5rem;
+        width: 100%;
+        max-width: 340px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .countdown div {
+        min-width: 0;
+        padding: 0.65rem 0.25rem;
+    }
+
+    .countdown span {
+        font-size: 1.5rem;
+    }
+
+    .countdown small {
+        font-size: 0.6rem;
+        letter-spacing: 0.5px;
+    }
+}
