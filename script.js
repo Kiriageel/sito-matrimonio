@@ -3,7 +3,7 @@
 // ==========================================
 document.title = `${WEDDING_CONFIG.sposi.nomi} | Il Nostro Matrimonio`;
 document.getElementById("nav-logo").innerText = WEDDING_CONFIG.sposi.iniziali;
-document.getElementById("hero-names").innerHTML = WEDDING_CONFIG.sposi.nomi.replace("&", '<span class="amp">&amp;</span>');
+document.getElementById("hero-names").innerHTML = WEDDING_CONFIG.sposi.nomi.replace(" e ", ' <span class="amp">e</span> ');
 document.getElementById("hero-date").innerText = `${WEDDING_CONFIG.sposi.dataTesto} • ${WEDDING_CONFIG.sposi.citta}`;
 document.getElementById("footer-text").innerText = `Con affetto, ${WEDDING_CONFIG.sposi.nomi} • ${WEDDING_CONFIG.sposi.anno}`;
 

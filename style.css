@@ -517,9 +517,5 @@ h2 {
 }
 
 .hero h1 .amp {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 0.75em;
-    color: var(--gold); /* Cambia in var(--accent) se la preferisci bordeaux */
-    margin: 0 0.12em;
+    color: var(--gold);
 }
