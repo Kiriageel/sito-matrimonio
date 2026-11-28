@@ -1,8 +1,61 @@
 // ==========================================
-// 1. COUNTDOWN MATRIMONIO
+// 1. POPOLAMENTO DATI DA config.js
 // ==========================================
-// MODIFICA QUI: Inserisci data e ora nel formato "YYYY-MM-DDTHH:MM:SS"
-const weddingDate = new Date("2027-06-20T11:00:00").getTime();
+document.title = `${WEDDING_CONFIG.sposi.nomi} | Il Nostro Matrimonio`;
+document.getElementById("nav-logo").innerText = WEDDING_CONFIG.sposi.iniziali;
+document.getElementById("hero-names").innerText = WEDDING_CONFIG.sposi.nomi;
+document.getElementById("hero-date").innerText = `${WEDDING_CONFIG.sposi.dataTesto} • ${WEDDING_CONFIG.sposi.citta}`;
+document.getElementById("footer-text").innerText = `Con affetto, ${WEDDING_CONFIG.sposi.nomi} • ${WEDDING_CONFIG.sposi.anno}`;
+
+// Cerimonia
+document.getElementById("cerimonia-orario").innerText = WEDDING_CONFIG.cerimonia.orario;
+document.getElementById("cerimonia-luogo").innerText = WEDDING_CONFIG.cerimonia.luogo;
+document.getElementById("cerimonia-indirizzo").innerText = WEDDING_CONFIG.cerimonia.indirizzo;
+document.getElementById("cerimonia-maps").href = WEDDING_CONFIG.cerimonia.linkMaps;
+
+// Ricevimento
+document.getElementById("ricevimento-orario").innerText = WEDDING_CONFIG.ricevimento.orario;
+document.getElementById("ricevimento-luogo").innerText = WEDDING_CONFIG.ricevimento.luogo;
+document.getElementById("ricevimento-indirizzo").innerText = WEDDING_CONFIG.ricevimento.indirizzo;
+document.getElementById("ricevimento-maps").href = WEDDING_CONFIG.ricevimento.linkMaps;
+
+// RSVP
+document.getElementById("rsvp-deadline").innerText = WEDDING_CONFIG.rsvp.dataLimite;
+document.getElementById("rsvp-form").action = WEDDING_CONFIG.rsvp.formspreeUrl;
+
+// Lista Nozze / IBAN
+document.getElementById("regalo-messaggio").innerText = WEDDING_CONFIG.regalo.messaggio;
+document.getElementById("regalo-intestatario").innerText = WEDDING_CONFIG.regalo.intestatario;
+document.getElementById("regalo-causale").innerText = WEDDING_CONFIG.regalo.causale;
+document.getElementById("iban-text").innerText = WEDDING_CONFIG.regalo.iban;
+
+// Foto e Album Condiviso
+const albumLink = document.getElementById("album-link");
+albumLink.innerText = WEDDING_CONFIG.foto.testoBottoneAlbum;
+if (WEDDING_CONFIG.foto.linkAlbum) {
+    albumLink.href = WEDDING_CONFIG.foto.linkAlbum;
+} else {
+    albumLink.style.opacity = "0.6";
+    albumLink.style.pointerEvents = "none";
+}
+
+const galleryGrid = document.getElementById("gallery-grid");
+if (WEDDING_CONFIG.foto.elencoFoto.length > 0) {
+    galleryGrid.innerHTML = WEDDING_CONFIG.foto.elencoFoto
+        .map(file => `<img src="img/${file}" alt="Foto matrimonio ${WEDDING_CONFIG.sposi.nomi}" loading="lazy">`)
+        .join("");
+} else {
+    galleryGrid.innerHTML = `
+        <div class="photo-placeholder">Foto in arrivo dopo il grande giorno</div>
+        <div class="photo-placeholder">Foto in arrivo dopo il grande giorno</div>
+        <div class="photo-placeholder">Foto in arrivo dopo il grande giorno</div>
+    `;
+}
+
+// ==========================================
+// 2. COUNTDOWN MATRIMONIO
+// ==========================================
+const weddingDate = new Date(WEDDING_CONFIG.sposi.dataCountdown).getTime();
 
 const countdownInterval = setInterval(() => {
     const now = new Date().getTime();
@@ -25,17 +78,14 @@ const countdownInterval = setInterval(() => {
     document.getElementById("seconds").innerText = String(seconds).padStart(2, "0");
 }, 1000);
 
-
 // ==========================================
-// 2. PULSANTE "COPIA IBAN"
+// 3. PULSANTE "COPIA IBAN"
 // ==========================================
 const copyBtn = document.getElementById("copy-iban-btn");
-const ibanText = document.getElementById("iban-text");
 const feedback = document.getElementById("copy-feedback");
 
 copyBtn.addEventListener("click", () => {
-    // Rimuove eventuali spazi prima di copiare l'IBAN negli appunti
-    const cleanIban = ibanText.innerText.replace(/\s+/g, "");
+    const cleanIban = WEDDING_CONFIG.regalo.iban.replace(/\s+/g, "");
     
     navigator.clipboard.writeText(cleanIban).then(() => {
         feedback.innerText = "IBAN copiato negli appunti!";
