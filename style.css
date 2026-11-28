@@ -1,12 +1,13 @@
 /* Modifica questi colori per cambiare lo stile dell'intero sito */
 :root {
-    --bg-main: #fdfcf9;
-    --bg-alt: #f4f1ea;
-    --text-main: #333333;
-    --text-muted: #666666;
-    --accent: #6b7c6e;       /* Verde salvia */
-    --accent-hover: #536356;
-    --border: #e2dcd0;
+    --bg-main: #fcfaf7;      /* Bianco neve caldo / Avorio */
+    --bg-alt: #f4eee8;       /* Champagne chiarissimo */
+    --text-main: #2c1e21;    /* Antracite caldo */
+    --text-muted: #6b5b5e;   /* Tortora */
+    --accent: #6e1d2a;       /* Bordeaux intenso */
+    --accent-hover: #4e121c; /* Bordeaux scuro */
+    --gold: #b89352;         /* Oro antico per i dettagli */
+    --border: #dfd3c3;       /* Bordo champagne dorato */
     --font-serif: 'Cormorant Garamond', serif;
     --font-sans: 'Montserrat', sans-serif;
 }
@@ -468,4 +469,34 @@ h2,
         font-size: 0.6rem;
         letter-spacing: 0.5px;
     }
+}
+
+/* ==========================================
+   DETTAGLI IN ORO ANTICO
+   ========================================== */
+.logo {
+    color: var(--accent);
+}
+
+.subtitle {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+.hero h1,
+h2 {
+    color: var(--accent);
+}
+
+.countdown div {
+    border-color: var(--gold);
+}
+
+.schedule-row {
+    border-top-color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+.iban-box {
+    border-color: var(--gold);
 }

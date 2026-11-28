@@ -93,3 +93,33 @@ copyBtn.addEventListener("click", () => {
         feedback.innerText = "Seleziona e copia manualmente l'IBAN.";
     });
 });
+
+/* ==========================================
+   DETTAGLI IN ORO ANTICO
+   ========================================== */
+.logo {
+    color: var(--accent);
+}
+
+.subtitle {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+.hero h1,
+h2 {
+    color: var(--accent);
+}
+
+.countdown div {
+    border-color: var(--gold);
+}
+
+.schedule-row {
+    border-top-color: var(--gold);
+    border-bottom-color: var(--gold);
+}
+
+.iban-box {
+    border-color: var(--gold);
+}
