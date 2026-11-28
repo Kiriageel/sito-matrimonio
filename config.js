@@ -3,8 +3,7 @@ const WEDDING_CONFIG = {
         nomi: "Alessio & Vanessa",
         iniziali: "A & V",
         dataTesto: "4 Dicembre 2027",
-        citta: "Da definire", // Es. "Roma" o "Milano"
-        // Formato obbligatorio per il countdown: "AAAA-MM-GGTHH:MM:SS"
+        citta: "Fellegara",
         dataCountdown: "2027-12-04T11:00:00",
         anno: "2027"
     },
@@ -19,7 +18,6 @@ const WEDDING_CONFIG = {
 
     rsvp: {
         dataLimite: "31 Ottobre 2027",
-        // Incolla qui il link del tuo form gratuito creato su formspree.io
         formspreeUrl: "https://formspree.io/f/xrpqvlny"
     },
 
@@ -31,11 +29,8 @@ const WEDDING_CONFIG = {
     },
 
     foto: {
-        // Quando avrai l'album su Google Foto o iCloud, incolla il link qui (altrimenti lascia "")
         linkAlbum: "",
         testoBottoneAlbum: "Vai all'Album Condiviso (in arrivo)",
-        // Dopo il matrimonio, metti le foto nella cartella img/ e scrivi qui i nomi dei file:
-        // Esempio: ["foto1.webp", "foto2.webp", "foto3.webp"]
         elencoFoto: []
     }
 };
