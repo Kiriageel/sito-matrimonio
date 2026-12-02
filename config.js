@@ -4,7 +4,7 @@ const WEDDING_CONFIG = {
         iniziali: "A & V",
         dataTesto: "4 Dicembre 2027",
         citta: "Fellegara",
-        dataCountdown: "2027-12-04T11:00:00",
+        dataCountdown: "2027-12-04T16:00:00",
         anno: "2027"
     },
 
