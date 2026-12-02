@@ -107,7 +107,8 @@
                     <textarea id="note" name="Note" rows="2" placeholder="Opzionale"></textarea>
                 </div>
 
-                <button type="submit" class="btn btn-full">Invia Conferma</button>
+                <button type="submit" class="btn btn-full" id="rsvp-submit-btn">Invia Conferma</button>
+                <p id="rsvp-status" class="rsvp-status" aria-live="polite"></p>
             </form>
         </div>
     </section>
@@ -144,6 +145,14 @@
     <footer>
         <p id="footer-text"></p>
     </footer>
+
+    <div id="easter-egg-modal" class="easter-egg-modal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="easter-egg-card">
+            <button type="button" id="easter-egg-close" class="easter-egg-close" aria-label="Chiudi">&times;</button>
+            <img id="easter-egg-img" src="" alt="Sorpresa">
+            <p id="easter-egg-caption" class="easter-egg-caption"></p>
+        </div>
+    </div>
 
     <!-- IMPORTANTE: config.js deve essere caricato PRIMA di script.js -->
     <script src="config.js"></script>

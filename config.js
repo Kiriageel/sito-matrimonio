@@ -32,5 +32,20 @@ const WEDDING_CONFIG = {
         linkAlbum: "https://photos.app.goo.gl/GoeYz5RhFFQbeA1w9",
         testoBottoneAlbum: "Apri l'Album e Carica le tue Foto",
         elencoFoto: []
+    },
+
+    easterEggs: {
+        kiss: {
+            file: "img/kiss.gif",
+            messaggio: "Un bacio dagli sposi!"
+        },
+        iSeeYou: {
+            file: "img/i-see-you.gif",
+            messaggio: "Ti abbiamo visto!"
+        },
+        gatto: {
+            file: "img/gatto.gif",
+            messaggio: "Conferma inviata! Ci vediamo al matrimonio!"
+        }
     }
 };
